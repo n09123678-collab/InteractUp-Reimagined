@@ -1,0 +1,232 @@
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f7f8ff;
+    color: #182044;
+    line-height: 1.6;
+}
+
+/* NAVIGATION BAR */
+header {
+    background: #ffffff;
+    padding: 18px 8%;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #6545e8;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #182044;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #6545e8;
+}
+
+/* HERO SECTION */
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    background:
+        radial-gradient(circle at 85% 25%, #b8a8ff 0, transparent 28%),
+        linear-gradient(120deg, #171b49, #4934a8 65%, #7656ed);
+    color: white;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.tagline {
+    color: #d6ccff;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 72px);
+    line-height: 1.1;
+    margin-bottom: 22px;
+}
+
+.hero-content > p:not(.tagline) {
+    font-size: 18px;
+    color: #e1ddff;
+    margin-bottom: 30px;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    padding: 13px 28px;
+    background: #ffca67;
+    color: #25204d;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ffffff;
+    transform: translateY(-4px);
+}
+
+/* GENERAL SECTIONS */
+.section {
+    padding: 85px 10%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 36px;
+    color: #38277d;
+    margin-bottom: 20px;
+}
+
+.section > p {
+    max-width: 700px;
+    margin: 0 auto 25px;
+    color: #62677f;
+    font-size: 17px;
+}
+
+/* OPPORTUNITY CARDS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    background: white;
+    padding: 38px 25px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(37, 30, 90, 0.08);
+    transition: 0.3s;
+    border-bottom: 4px solid #7458eb;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(37, 30, 90, 0.15);
+}
+
+.card h3 {
+    color: #6244d7;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.card p {
+    color: #686d83;
+}
+
+/* COMMUNITY SECTION */
+.community {
+    background: #eeebff;
+}
+
+.community .btn {
+    margin-top: 15px;
+}
+
+/* FOOTER */
+footer {
+    background: #171b49;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 60px 7%;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 60px 7%;
+    }
+}
+
+.card.selected {
+    border-bottom-color: #ffb52e;
+    background: #f0edff;
+    transform: translateY(-8px);
+}
+
+/* WHY CHOOSE INTERACTUP SECTION */
+
+.features {
+    background: #ffffff;
+}
+
+.features .card {
+    border: 1px solid #e4ddff;
+    border-bottom: 4px solid #7458eb;
+    padding: 40px 25px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+.features .card:hover {
+    background: #f4f0ff;
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(80, 55, 160, 0.12);
+}
+
+.features h3 {
+    font-size: 22px;
+}
